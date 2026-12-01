@@ -1,0 +1,6 @@
+# pyproject.toml
+[tool.ruff]
+line-length = 88  # 라인별 최대 글자 수
+
+[tool.ruff.lint]
+select = ["E", "F"]  # 기본 오류/포맷 규칙
